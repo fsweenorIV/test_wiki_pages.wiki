@@ -11,3 +11,5 @@ Link for this Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki
 Link for Doc 1 Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki/Doc-1 
 <br> 
 [Click Here](Doc-1)
+<br> 
+For this link I did not need to specify "/" before the name of the wiki (I think because they are in the same location hierarchically speaking). 
