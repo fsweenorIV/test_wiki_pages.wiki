@@ -8,4 +8,5 @@ Link for this Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki
 
 [Link to README.md](../blob/main/README.md)
 
-Link for Doc 1 Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki/Doc-1 [Click Here](/Doc-1)
+Link for Doc 1 Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki/Doc-1 
+[Click Here](Doc-1)
