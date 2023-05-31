@@ -1,0 +1,1 @@
+This is another document page (doc 2)
