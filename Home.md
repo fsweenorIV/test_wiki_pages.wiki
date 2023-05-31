@@ -17,4 +17,6 @@ For this link I did not need to specify "/" before the name of the wiki (I think
 Testing the ability to make folders and sub-folders for wiki pages. [Link](/wiki_folder/wiki_in_folder)
 That link went to a 404 page. 
 
-Test 2 for the ability to make folders and sub-folders for wiki pages. [Link](wiki_folder/wiki_in_folder)
+Test 2 for the ability to make folders and sub-folders for wiki pages. [Link](wiki_folder/wiki_in_folder) Took me to a create new wiki page with the name wiki_folder. 
+
+
