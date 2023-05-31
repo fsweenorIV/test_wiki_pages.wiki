@@ -1,0 +1,5 @@
+Welcome to the test_wiki_pages wiki!
+
+This is the first page of the wiki which I will be attempting to link to other pages/documents. This is to test the functionality and see how we will be able to implement this in order to host our code's documentation. 
+
+The goal is to further understand how this will work and hopefully be able to start documenting this way. 
