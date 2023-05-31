@@ -15,8 +15,8 @@ Link for Doc 1 Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki/Doc-1
 For this link I did not need to specify "/" before the name of the wiki (I think because they are in the same location hierarchically speaking). 
 
 Testing the ability to make folders and sub-folders for wiki pages. [Link](/wiki_folder/wiki_in_folder)
-That link went to a 404 page. 
+That link went to a 404 page. (and still does)
 
 Test 2 for the ability to make folders and sub-folders for wiki pages. [Link](wiki_folder/wiki_in_folder) Took me to a create new wiki page with the name wiki_folder. 
 
-
+From my testing with the Wiki pages, it looks like we can either use the sidebar function to make them all wiki pages, however, we can't collapse the list. Or we can have one Home wiki page that then links to a docs or readme file within the repo itself and have each of those files have a link back to the Home wiki page. We would still have to set up the links to the various documents in a type of list that I don't think we would be able to collapse. 
