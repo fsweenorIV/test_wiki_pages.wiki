@@ -5,3 +5,5 @@ This is the first page of the wiki which I will be attempting to link to other p
 The goal is to further understand how this will work and hopefully be able to start documenting this way. 
 
 Link for this Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki
+
+[Link to README.md](../blob/main/README.md
