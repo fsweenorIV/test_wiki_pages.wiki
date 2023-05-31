@@ -2,4 +2,4 @@ Testing the sidebar functionality to see if we can get something like a folder s
 * [Home](Home)
     * [Doc 1](Doc-1)
         * [Wiki](wiki_folder)
-
+    * [Doc 2](Doc-2)
