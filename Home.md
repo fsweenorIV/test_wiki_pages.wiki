@@ -8,10 +8,11 @@ The goal is to further understand how this will work and hopefully be able to st
 * [Link to README.md](../blob/main/README.md)
 * Link for Doc 1 Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki/Doc-1 
     * [Click Here](Doc-1)
-* Link for Doc 2 Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki/Doc-2 
-    * [Click Here](Doc-2)
         * For this link I did not need to specify "/" before the name of the wiki (I think because they are in the same location hierarchically speaking). 
         * Confirmed this with some further research (wiki's don't have a folder structure in place)
+* Link for Doc 2 Wiki: https://github.com/fsweenorIV/test_wiki_pages/wiki/Doc-2 
+    * [Click Here](Doc-2)
+* Link for [wiki_folder](wiki_folder)
 * Testing the ability to make folders and sub-folders for wiki pages. [Link](/wiki_folder/wiki_in_folder)
     * That link went to a 404 page. (and still does)
     * As noted above, wiki's don't have a folder structure in place.
